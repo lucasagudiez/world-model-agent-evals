@@ -1,0 +1,182 @@
+version: 1
+repo: world-model-agent-evals
+targets:
+- name: Ashley Edwards
+  organization: Google DeepMind
+  tier: tier_1_author
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: Genie / interactive environments
+  source_url: https://arxiv.org/abs/2402.15391
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://deepmind.google/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: DeepMind SIMA 2 team
+  organization: Google DeepMind
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: 3D virtual-world agents / Gemini-powered agents
+  source_url: https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://deepmind.google/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Jack Parker-Holder
+  organization: Google DeepMind
+  tier: tier_1_author
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: Genie / world models / open-endedness
+  source_url: https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: public_profile
+  contact_email: null
+  contact_url: https://jparkerholder.github.io/
+  contact_confidence: medium_high
+  contact_notes: Resolve current preferred email from public profile before sending.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Shlomi Fruchter
+  organization: Google DeepMind
+  tier: tier_1_author
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: Genie 3 / world models
+  source_url: https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://deepmind.google/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Tim Brooks world-modeling team
+  organization: Google DeepMind
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: world models for games and robot training
+  source_url: https://www.theverge.com/2025/1/7/24338053/google-deepmind-world-modeling-ai-team-gaming-robot-training
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://deepmind.google/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Tim Rocktäschel
+  organization: Google DeepMind / UCL
+  tier: tier_1_author
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: Genie / open-ended agents / environments
+  source_url: https://arxiv.org/abs/2402.15391
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://deepmind.google/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: NVIDIA robotics / Omniverse embodied AI researchers
+  organization: NVIDIA
+  tier: tier_1_bridge
+  quality_score_0_5: 4
+  status: needs_public_contact_resolution
+  why_high_quality: simulation / robotics / embodied agents
+  source_url: https://www.nvidia.com/en-us/research/
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://www.nvidia.com/en-us/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: AssetOpsBench maintainers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_type: github_repo
+  contact_email: null
+  contact_url: https://github.com/IBM/AssetOpsBench/issues
+  contact_confidence: high
+  contact_notes: Best route is GitHub issue/discussion or existing Giridhar email thread.
+  contact_resolved_at_utc: '2026-05-24T04:57:16Z'
+  contact_resolution_status: resolved
+- name: Google DeepMind Genie researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://deepmind.google/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Google DeepMind SIMA researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://deepmind.google/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Meta embodied AI / Reality Labs researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://ai.meta.com/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: NVIDIA robotics/simulation researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://www.nvidia.com/en-us/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Yichang Xu
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_type: public_email
+  contact_email: xuyichang@gatech.edu
+  contact_url: https://ycformal.github.io/
+  contact_confidence: high
+  contact_notes: Public email shown in Gmail thread / Georgia Tech affiliation.
+  contact_resolved_at_utc: '2026-05-24T04:57:16Z'
+  contact_resolution_status: resolved
+updated_at_utc: '2026-05-24T08:46:04Z'

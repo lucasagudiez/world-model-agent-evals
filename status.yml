@@ -1,0 +1,11 @@
+version: 1
+repo: world-model-agent-evals
+status: phase_1_research_in_progress
+created_at_utc: '2026-05-22T20:25:20Z'
+public_claim: prototype/scaffold only
+next_actions:
+- expand latest papers coverage toward phase_1 target (20 total; currently 10)
+- expand open-source repo coverage toward phase_1 target (10 total; currently 9)
+- expand blogs/project pages coverage toward phase_1 target (10 total; currently 5)
+- update feature matrix
+- draft outreach to top researchers

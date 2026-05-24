@@ -1,0 +1,8 @@
+version: 1
+repo: world-model-agent-evals
+target_labs:
+- Google DeepMind Genie / SIMA / world models
+- Meta FAIR embodied agents
+- Meta Reality Labs / simulation
+- NVIDIA robotics / Omniverse / embodied AI
+- Stanford/Berkeley/CMU robotics and world-model groups

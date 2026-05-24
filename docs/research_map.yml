@@ -1,0 +1,16 @@
+version: 1
+repo: world-model-agent-evals
+target_labs:
+- Google DeepMind Genie / SIMA / world models
+- Meta FAIR embodied agents
+- Meta Reality Labs / simulation
+- NVIDIA robotics / Omniverse / embodied AI
+- Stanford/Berkeley/CMU robotics and world-model groups
+research_questions:
+- action-conditioned world state
+- long-horizon planning traces
+- recovery after environment changes
+- world-model consistency checks
+- task decomposition metrics
+- unsafe shortcut detection
+- simulation-to-real-style failure categories

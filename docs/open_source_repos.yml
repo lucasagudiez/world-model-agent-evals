@@ -1,0 +1,115 @@
+version: 1
+repo: world-model-agent-evals
+repos:
+- name: world model repos
+  status: seed_to_research
+  url: null
+  license: null
+  features: []
+  gaps: []
+  outreach_targets: []
+- name: game-agent environment repos
+  status: seed_to_research
+  url: null
+  license: null
+  features: []
+  gaps: []
+  outreach_targets: []
+- name: robotics simulation benchmark repos
+  status: seed_to_research
+  url: null
+  license: null
+  features: []
+  gaps: []
+  outreach_targets: []
+- name: AssetOpsBench
+  status: seed_to_research
+  url: null
+  license: null
+  features: []
+  gaps: []
+  outreach_targets: []
+- name: Open X-Embodiment
+  status: researched_exact_source
+  url: https://robotics-transformer-x.github.io/
+  owner_org_or_author: DeepMind / robotics community
+  license: null
+  stars_if_available: null
+  what_features_it_has:
+  - robot data/model ecosystem
+  what_features_it_lacks:
+  - agent trace-diagnostic eval layer
+  what_we_can_reproduce_or_extend: []
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: OpenVLA
+  status: researched_exact_source
+  url: https://github.com/openvla/openvla
+  owner_org_or_author: openvla
+  license: MIT
+  stars_if_available: null
+  what_features_it_has:
+  - open-source VLA training/evaluation code
+  - robot manipulation action-generation baseline
+  what_features_it_lacks:
+  - explicit world-model consistency eval harness
+  what_we_can_reproduce_or_extend:
+  - VLA baseline integration into scenario runner
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: IsaacLab
+  status: researched_exact_source
+  url: https://github.com/isaac-sim/IsaacLab
+  owner_org_or_author: NVIDIA
+  license: BSD-3-Clause
+  stars_if_available: null
+  what_features_it_has:
+  - GPU-accelerated robotics simulation and learning workflows
+  - sim-to-real oriented environment stack
+  what_features_it_lacks:
+  - project-specific agent trace diagnostics
+  what_we_can_reproduce_or_extend:
+  - reusable robotics scenario backends
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: IsaacLab-Arena
+  status: researched_exact_source
+  url: https://github.com/isaac-sim/IsaacLab-Arena
+  owner_org_or_author: NVIDIA
+  license: Apache-2.0
+  stars_if_available: null
+  what_features_it_has:
+  - composable task curation for robotic policy evaluation
+  - scalable benchmark-style environment composition
+  what_features_it_lacks:
+  - stable production APIs (alpha status)
+  what_we_can_reproduce_or_extend:
+  - compositional scenario generation patterns
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: Isaac-GR00T
+  status: researched_exact_source
+  url: https://github.com/NVIDIA/Isaac-GR00T
+  owner_org_or_author: NVIDIA
+  license: Other
+  stars_if_available: null
+  what_features_it_has:
+  - open humanoid robot foundation model assets/code
+  - VLA-style robotics model stack
+  what_features_it_lacks:
+  - benchmark-neutral eval harness for our research questions
+  what_we_can_reproduce_or_extend:
+  - humanoid-policy eval slice as optional track
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: VLA / robot foundation model repos
+  status: seed_to_research
+  url: null
+  license: null
+  stars_if_available: null
+  what_features_it_has: []
+  what_features_it_lacks: []
+  what_we_can_reproduce_or_extend: []
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+updated_at_utc: '2026-05-24T09:07:01Z'

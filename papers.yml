@@ -1,0 +1,150 @@
+version: 1
+updated_at_utc: '2026-05-24T09:07:01Z'
+repo: world-model-agent-evals
+papers:
+- title: world models for robot/game training
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: game-agent benchmarks
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: AssetOpsBench
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'Genie 3: A new frontier for world models'
+  status: researched_exact_source
+  url: https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/
+  authors: null
+  lab_or_institution: Google DeepMind
+  key_contribution: Interactive generative world model direction.
+  features_to_include_or_track:
+  - interactive world generation
+  - action-conditioned environment
+  - world consistency
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'Genie: Generative Interactive Environments'
+  status: researched_exact_source
+  url: https://arxiv.org/abs/2402.15391
+  authors: null
+  lab_or_institution: Google DeepMind
+  key_contribution: Generative interactive environments from video data.
+  features_to_include_or_track:
+  - action-conditioned environments
+  - interactive evaluation
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'SIMA: Scalable Instructable Multiworld Agent'
+  status: researched_exact_source
+  url: https://deepmind.google/discover/blog/sima-generalist-ai-agent-for-3d-virtual-environments/
+  authors: null
+  lab_or_institution: Google DeepMind
+  key_contribution: Generalist AI agent for 3D virtual/game environments.
+  features_to_include_or_track:
+  - 3D environment tasks
+  - instruction following
+  - multiworld generalization
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'Open X-Embodiment: Robotic Learning Datasets and RT-X Models'
+  status: researched_exact_source
+  url: https://robotics-transformer-x.github.io/
+  authors: null
+  lab_or_institution: Google DeepMind / robotics community
+  key_contribution: Large cross-embodiment robotics dataset/model project.
+  features_to_include_or_track:
+  - robotic tasks
+  - embodiment generalization
+  - VLA relevance
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'WorldSimBench: Towards Video Generation Models as World Simulators'
+  status: researched_exact_source
+  url: https://arxiv.org/abs/2410.18072
+  authors: null
+  lab_or_institution: null
+  key_contribution: Benchmark framing video generation models as world simulators.
+  features_to_include_or_track:
+  - embodied scenario evaluation
+  - world-simulator taxonomy
+  - human preference aligned judging
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'WorldModelBench: Judging Video Generation Models As World Models'
+  status: researched_exact_source
+  url: https://arxiv.org/abs/2502.20694
+  authors: null
+  lab_or_institution: null
+  key_contribution: Evaluation benchmark for world-model capability with physics and instruction checks.
+  features_to_include_or_track:
+  - physics adherence checks
+  - instruction-following consistency
+  - world-model violation detection
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'OpenVLA: An Open-Source Vision-Language-Action Model'
+  status: researched_exact_source
+  url: https://arxiv.org/abs/2406.09246
+  authors: null
+  lab_or_institution: Stanford / Berkeley / Toyota Research Institute / Google DeepMind collaborators
+  key_contribution: Open-source VLA baseline for robot manipulation and policy evaluation.
+  features_to_include_or_track:
+  - VLA action generation baseline
+  - manipulation task evaluation
+  - low-rank adaptation path
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: robotics foundation model / VLA papers
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Genie / Genie 3
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: SIMA
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Open X-Embodiment
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []

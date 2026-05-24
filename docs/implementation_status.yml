@@ -1,0 +1,9 @@
+version: 1
+repo: world-model-agent-evals
+statuses:
+- planned
+- scaffolded
+- partial
+- implemented
+- rejected_with_reason
+current_summary: No implementation claims yet; scaffold and research map created.

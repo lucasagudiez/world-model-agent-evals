@@ -1,0 +1,188 @@
+version: 1
+updated_at_utc: '2026-05-24T09:07:01Z'
+repo: world-model-agent-evals
+features:
+- feature: action-conditioned world state
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: long-horizon planning traces
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: recovery after environment changes
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: world-model consistency checks
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: task decomposition metrics
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: unsafe shortcut detection
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: simulation-to-real-style failure categories
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: 'research item: world models for robot/game training'
+  source: world models for robot/game training
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: game-agent benchmarks'
+  source: game-agent benchmarks
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: AssetOpsBench'
+  source: AssetOpsBench
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: controlled planning ability axis for LLM game agents
+  source: Yichang Xu email feedback
+  status: planned
+  notes: Benchmark should isolate planning ability rather than only final task success.
+- feature: controlled exploration strategy axis for LLM game agents
+  source: Yichang Xu email feedback
+  status: planned
+  notes: Benchmark should fairly compare exploration strategy across agents.
+- feature: long-horizon memory axis for LLM game agents
+  source: Yichang Xu email feedback
+  status: planned
+  notes: Benchmark should isolate long-horizon memory in controlled settings.
+- feature: METR-style time-horizon evaluation axis
+  source: METR autonomy eval packet
+  status: planned
+  notes: Track planning depth, memory burden, recovery pressure, and task duration.
+- feature: interactive world generation
+  source: 'Genie 3: A new frontier for world models'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: action-conditioned environment
+  source: 'Genie 3: A new frontier for world models'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: world consistency
+  source: 'Genie 3: A new frontier for world models'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: action-conditioned environments
+  source: 'Genie: Generative Interactive Environments'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: interactive evaluation
+  source: 'Genie: Generative Interactive Environments'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: 3D environment tasks
+  source: 'SIMA: Scalable Instructable Multiworld Agent'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: instruction following
+  source: 'SIMA: Scalable Instructable Multiworld Agent'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: multiworld generalization
+  source: 'SIMA: Scalable Instructable Multiworld Agent'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: robotic tasks
+  source: 'Open X-Embodiment: Robotic Learning Datasets and RT-X Models'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: embodiment generalization
+  source: 'Open X-Embodiment: Robotic Learning Datasets and RT-X Models'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: VLA relevance
+  source: 'Open X-Embodiment: Robotic Learning Datasets and RT-X Models'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: industrial tasks
+  source: AssetOpsBench
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: agent benchmark
+  source: AssetOpsBench
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: MCP/tools
+  source: AssetOpsBench
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: embodied scenario evaluation
+  source: 'WorldSimBench: Towards Video Generation Models as World Simulators'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: world-simulator taxonomy
+  source: 'WorldSimBench: Towards Video Generation Models as World Simulators'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: physics adherence checks
+  source: 'WorldModelBench: Judging Video Generation Models As World Models'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: instruction-following consistency
+  source: 'WorldModelBench: Judging Video Generation Models As World Models'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: world-model violation detection
+  source: 'WorldModelBench: Judging Video Generation Models As World Models'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: VLA action generation baseline
+  source: 'OpenVLA: An Open-Source Vision-Language-Action Model'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: manipulation task evaluation
+  source: 'OpenVLA: An Open-Source Vision-Language-Action Model'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: 'research item: robotics foundation model / VLA papers'
+  source: robotics foundation model / VLA papers
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Genie 3: A new frontier for world models'
+  source: 'Genie 3: A new frontier for world models'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Genie: Generative Interactive Environments'
+  source: 'Genie: Generative Interactive Environments'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: SIMA: Scalable Instructable Multiworld Agent'
+  source: 'SIMA: Scalable Instructable Multiworld Agent'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Open X-Embodiment: Robotic Learning Datasets and RT-X Models'
+  source: 'Open X-Embodiment: Robotic Learning Datasets and RT-X Models'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: WorldSimBench: Towards Video Generation Models as World Simulators'
+  source: 'WorldSimBench: Towards Video Generation Models as World Simulators'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: WorldModelBench: Judging Video Generation Models As World Models'
+  source: 'WorldModelBench: Judging Video Generation Models As World Models'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: OpenVLA: An Open-Source Vision-Language-Action Model'
+  source: 'OpenVLA: An Open-Source Vision-Language-Action Model'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Genie / Genie 3'
+  source: Genie / Genie 3
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: SIMA'
+  source: SIMA
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Open X-Embodiment'
+  source: Open X-Embodiment
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
